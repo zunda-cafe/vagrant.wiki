@@ -14,7 +14,6 @@ $ cd Vagrant/centos7
 $ vagrant init centos/7 ← CentOS7にカスタマイズされたVagrantfileが作成される
 $ vagrant up ← CentOS7イメージがダウンロードされ仮想マシンを起動します
 $ vagrant ssh ← 仮想マシンへログイン
-$ vagrant ssh
 [vagrant@localhost ~]$ ls ← 仮想マシンのlsです
 [vagrant@localhost ~]$ exit
 ````
