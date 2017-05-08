@@ -27,6 +27,8 @@ ViurtulBoxの設定は Vagrantfile に記載することができます。
 
 ## VitualBox のインストール
 
+### Mac
+
 VirtualBox 公式サイト
 https://www.virtualbox.org/
 から
@@ -34,6 +36,10 @@ https://www.virtualbox.org/
 をダウンロードしてインストール
 
 ## Vagrant のインストール
+
+### Windows
+
+（執筆協力求む）
 
 ### Mac
 
