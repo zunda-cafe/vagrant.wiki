@@ -1,12 +1,36 @@
 # Vagrant（ベイグラント）ってなに？
 
-Hashicorp社が提供している**仮想環境構築ツール**。
+仮想マシンをすごく簡単にシンプルに構築するソフトウェア
 
-VitualBox等単体ではOSイメージを登録する必要があった必要があったのに対し、Vagrantでは以下の作業をコード化（プログラム化）することができます。
+## VMWare や VirtualBox とはどう違うの？
 
-* OS（仮想マシン）の作成
-* OSの設定
-* OS構築後の設定（ミドルウェア構築やアプリケーションデプロイなど）
+Vagrant は VMWare や VirtualBox のフロントに立つソフトウェアです。Vagrant を動作させるためには VMWare や VirtualBox など必要ですが、Vagrant の簡単なコマンドで VMWare や VirtualBox をコントロールすることができます。
 
-上記のような一連の手順をVagrantfileに記載し、これを共有することで、誰もが同じ環境を作ることができます。
+## どれくらい簡単に構築できるの？
+
+````
+$ mkdir work
+$ cd work
+$ vagrant init
+$ vi Vagrantfile ← ファイル内容は後述
+$ vagrant up ← CentOS7イメージがダウンロードされ仮想マシンを起動します
+$ vagrant ssh ← 仮想マシンへ接続します
+[vagrant@demo ~]$ ls ← 仮想マシンのlsです
+[vagrant@demo ~]$ exit
+````
+
+````
+$ cat Vagrantfile
+# -*- mode: ruby -*-
+# vi: set ft=ruby :
+
+Vagrant.configure(2) do |config|
+  config.vm.box = "centos/7"
+  config.vm.hostname = "demo"
+  config.vm.network :private_network, ip: "192.168.33.10"
+  config.vm.synced_folder ".", "/home/vagrant/sync", disabled: true
+end
+````
+
+ 
 
