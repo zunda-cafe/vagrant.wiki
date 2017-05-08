@@ -57,3 +57,6 @@ Vagrant 1.9.4
 ### Windows
 
 （執筆協力求む）
+
+## リンク集
+[新人向け開発環境知識（Vagrant編） - Qiita](http://qiita.com/a56_hohihohi/items/b77e00605c0b3178d071)
