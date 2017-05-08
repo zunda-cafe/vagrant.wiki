@@ -2,6 +2,9 @@
 
 仮想マシンをすごく簡単にシンプルに構築するソフトウェア
 
+![Vagrant概念図](https://www.unionnet.jp/wp/wp-content/uploads/2014/02/vagrant-image.jpg)
+（画像引用：[仮想環境構築ツール「Vagrant」でローカル開発環境を構築してみた | ウェブ戦略・コンサルティング UNIONNET Inc.](https://www.unionnet.jp/blog/vagrant-1/)）
+
 ## VMWare や VirtualBox とはどう違うのか？
 
 Vagrant は VMWare や VirtualBox のフロントに立つソフトウェアです。Vagrant を動作させるためには VMWare や VirtualBox など必要ですが、Vagrant の簡単なコマンドで VMWare や VirtualBox をコントロールすることができます。
