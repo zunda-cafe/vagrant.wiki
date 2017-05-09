@@ -12,6 +12,8 @@ Vagrant は VMWare や VirtualBox のフロントに立つソフトウェアで�
 
 ## どれくらい簡単に構築できるのか？
 
+VirtualBox と　Vagrant をインストールした直後、以下のコマンドを実行。（VirualBoxには何も入れていません）
+
 ````
 $ mkdir -p Vagrant/centos7
 $ cd Vagrant/centos7
