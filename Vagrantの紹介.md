@@ -79,5 +79,14 @@ $ vagrant --version
 Vagrant 1.9.4
 ````
 
+インストール後のコマンド実行時に下記エラーが出た場合の対処策
+```
+"rsync" could not be found on your PATH. Make sure that rsync
+is properly installed on your system and available on the PATH.
+```
+原因：windows環境ではデフォルトでrsyncが入っていないので、エラー
+対処：http://qiita.com/tenmyo/items/c2bb714117c98ae979de
+※上記URLのrsync/sshのパッケージをCygwinを使ってインストール
+
 ## リンク集
 [新人向け開発環境知識（Vagrant編） - Qiita](http://qiita.com/a56_hohihohi/items/b77e00605c0b3178d071)
