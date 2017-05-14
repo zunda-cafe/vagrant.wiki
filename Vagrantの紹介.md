@@ -33,6 +33,14 @@ ViurtulBoxの設定は Vagrantfile に記載することができます。
 
 ## VitualBox のインストール
 
+### windows
+
+VirtualBox 公式サイト
+https://www.virtualbox.org/wiki/Downloads
+から
+VirtualBox-5.1.22-115126-Win.exe
+をダウンロードしてインストール
+
 ### Mac
 
 VirtualBox 公式サイト
@@ -45,7 +53,11 @@ https://www.virtualbox.org/
 
 ### Windows
 
-（執筆協力求む）
+公式サイト
+http://www.vagrantup.com/
+から
+vagrant_1.9.4.msi
+をダウンロードしてインストール
 
 ### Mac
 
