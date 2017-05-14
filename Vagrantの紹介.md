@@ -33,14 +33,6 @@ ViurtulBoxの設定は Vagrantfile に記載することができます。
 
 ## VitualBox のインストール
 
-### windows
-
-VirtualBox 公式サイト
-https://www.virtualbox.org/wiki/Downloads
-から
-VirtualBox-5.1.22-115126-Win.exe
-をダウンロードしてインストール
-
 ### Mac
 
 VirtualBox 公式サイト
@@ -49,15 +41,17 @@ https://www.virtualbox.org/
 5.1.22/VirtualBox-5.1.22-115126-OSX.dmg
 をダウンロードしてインストール
 
-## Vagrant のインストール
 
 ### Windows
 
-公式サイト
-http://www.vagrantup.com/
+VirtualBox 公式サイト
+https://www.virtualbox.org/wiki/Downloads
 から
-vagrant_1.9.4.msi
+VirtualBox-5.1.22-115126-Win.exe
 をダウンロードしてインストール
+
+
+## Vagrant のインストール
 
 ### Mac
 
@@ -74,7 +68,16 @@ Vagrant 1.9.4
 
 ### Windows
 
-（執筆協力求む）
+公式サイト
+http://www.vagrantup.com/
+から
+vagrant_1.9.4.msi
+をダウンロードしてインストール
+
+````
+$ vagrant --version
+Vagrant 1.9.4
+````
 
 ## リンク集
 [新人向け開発環境知識（Vagrant編） - Qiita](http://qiita.com/a56_hohihohi/items/b77e00605c0b3178d071)
